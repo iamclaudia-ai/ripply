@@ -40,9 +40,9 @@
     "format:check": "oxfmt --check --ignore-path .oxfmtignore"
   },
   "devDependencies": {
-    "@types/bun": "^1.4.5",
+    "@types/bun": "~1.4.5",
     "oxfmt": "^0.83.0",
-    "oxlint": "^1.98.0",
-    "typescript": "^7"
+    "oxlint": "^1.99.0",
+    "typescript": "^7.1.2"
   }
 }
